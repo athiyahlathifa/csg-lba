@@ -1,5 +1,6 @@
 import Header from './components/Header.jsx';
 import TableOfContents from './components/TableOfContents.jsx';
+import VideoSection from './components/VideoSection.jsx';
 import Section1CSG from './components/sections/Section1CSG.jsx';
 import Section2Comparison from './components/sections/Section2Comparison.jsx';
 import Section3ProductionRules from './components/sections/Section3ProductionRules.jsx';
@@ -13,6 +14,7 @@ export default function App() {
       <TableOfContents />
 
       <main className="max-w-3xl mx-auto px-5 sm:px-8">
+        <VideoSection />
         <article>
           <Section1CSG />
           <Section2Comparison />

@@ -1,4 +1,12 @@
 export default function Header() {
+  const handleScrollToVideo = (event) => {
+    event.preventDefault();
+    const target = document.getElementById('video-section');
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <header className="pt-14 pb-10 sm:pt-20 sm:pb-12">
       <div className="max-w-3xl mx-auto px-5 sm:px-8">
@@ -35,12 +43,19 @@ export default function Header() {
           </div>
 
           <a
-            href="https://drive.google.com/file/d/YOUR_VIDEO_ID/view"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#video-section"
+            onClick={handleScrollToVideo}
             className="inline-flex items-center gap-1.5 rounded-full border border-accent px-4 py-1.5 text-xs font-medium text-accent bg-surface transition-colors hover:bg-blush focus:outline-none focus-visible:ring-1 focus-visible:ring-accent"
           >
-            Tonton Video Presentasi (Drive) ↗
+            <svg
+              className="w-3 h-3 shrink-0"
+              viewBox="0 0 16 16"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M3.5 2.75a.75.75 0 0 1 1.135-.643l8.5 5.25a.75.75 0 0 1 0 1.286l-8.5 5.25A.75.75 0 0 1 3.5 13.25V2.75Z" />
+            </svg>
+            <span>Tonton Video Presentasi</span>
           </a>
         </div>
       </div>
