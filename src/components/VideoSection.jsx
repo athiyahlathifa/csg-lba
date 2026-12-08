@@ -20,7 +20,7 @@ export default function VideoSection() {
               Media Presentasi
             </span>
             <span className="font-mono text-[11px] text-accent">
-              Durasi 7 Menit · HD 16:9
+              HD 16:9
             </span>
           </div>
 
@@ -28,7 +28,7 @@ export default function VideoSection() {
             id="video-section-heading"
             className="mt-1.5 font-serif text-xl sm:text-2xl font-medium leading-snug text-ink"
           >
-            Video Penjelasan (7 Menit)
+            Video Penjelasan
           </h2>
 
           <p className="mt-1 font-sans text-xs sm:text-sm leading-relaxed text-muted">
