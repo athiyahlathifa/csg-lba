@@ -42,10 +42,10 @@ export default function VideoSection() {
           <div className="aspect-video w-full rounded-xl overflow-hidden bg-[#1E1A1B]">
             <video
               className="block w-full h-full object-contain"
-              src="./video/video-csg.mp4"
+              src={`${import.meta.env.BASE_URL}video/video-csg.mp4`}
               controls
               playsInline
-              preload="metadata"
+              preload="auto"
             >
               Browser Anda tidak mendukung pemutaran video HTML5.
             </video>
